@@ -1,81 +1,134 @@
 ![libft-dark](https://github.com/user-attachments/assets/6d092f7c-995b-43e3-ae39-6fb372bd08b9)
 
-![C Programming](https://img.shields.io/badge/Language-C-blue)
-![42School](https://img.shields.io/badge/42School-Project-blue)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![42 School](https://img.shields.io/badge/42-Project-black?style=for-the-badge&logo=42&logoColor=white)
+![Makefile](https://img.shields.io/badge/Make-GNU-A42E2B?style=for-the-badge&logo=gnu&logoColor=white)
 
-## ᴅᴇꜱᴄʀɪᴘᴛɪᴏɴ
+# libft
 
-**Libft** is a custom implementation of essential C standard library functions. This project is part of the 42 curriculum and aims to deepen understanding of fundamental concepts in the C programming language by re-implementing commonly used functions from `<string.h>`, `<ctype.h>`, and other libraries. It is the foundation for future projects at 42, where having a strong grasp of C basics is crucial.
+> Implementación propia de funciones esenciales de la biblioteca estándar de C. Es el primer proyecto del *common
+> core* de la 42 School y la base sobre la que se apoyan los proyectos posteriores.
 
-## ᴘʀᴏᴊᴇᴄᴛ ᴏʙᴊᴇᴄᴛɪᴠᴇꜱ
+## ᴅᴇꜱᴄʀɪᴘᴄɪᴏ́ɴ
 
-- Implement a collection of essential C functions from scratch.
-- Gain deeper understanding of memory manipulation, string operations, and algorithms.
-- Develop skills to work with pointers and data structures.
-- Build a solid foundation for future C projects in the 42 curriculum.
+**libft** reimplementa desde cero funciones habituales de `<string.h>`, `<ctype.h>`, `<stdlib.h>` y otras,
+empaquetándolas en una biblioteca estática `libft.a`. El objetivo es afianzar el manejo de memoria, punteros,
+cadenas y estructuras de datos en C.
 
-## ᴄᴏɴᴛʀɪʙᴜᴛᴇ ᴀɴᴅ ʀᴇᴄʀᴇᴀᴛᴇ ᴛʜᴇ ᴘʀᴏᴊᴇᴄᴛ
+## ᴏʙᴊᴇᴛɪᴠᴏꜱ ᴅᴇʟ ᴘʀᴏʏᴇᴄᴛᴏ
 
->[!IMPORTANT]
-> [**ReadmeFirst**](ReadmeFirst) 
+- Implementar un conjunto de funciones básicas de C sin usar la libc.
+- Entender a fondo la manipulación de memoria, las operaciones con cadenas y algunos algoritmos.
+- Practicar el trabajo con punteros y con listas enlazadas (parte bonus).
+- Construir una base sólida y reutilizable para el resto del cursus.
 
-## ꜰᴜɴᴄᴛɪᴏɴꜱ ɪɴᴄʟᴜᴅᴇᴅ
+> [!IMPORTANT]
+> En la carpeta [**ReadmeFirst**](ReadmeFirst) hay apuntes y diagramas función a función (incluida la carpeta
+> [BONUS](ReadmeFirst/BONUS)); en [**diagramas**](diagramas) hay esquemas de las funciones de lista.
 
-The following is a list of functions that are part of this library, categorized by their respective headers:
+## ꜰᴜɴᴄɪᴏɴᴇꜱ ɪɴᴄʟᴜɪᴅᴀꜱ
 
-### ꜱᴛʀɪɴɢ ᴍᴀɴɪᴘᴜʟᴀᴛɪᴏɴ
+### Manipulación de cadenas
 
-- [**STRLEN**](libft/ft_strlen.c) : Calculates the length of a string.
-- [**STRCHR**](libft/ft_strchr.c) : Finds the first occurrence of a character in a string.
-- [**STRRCHR**](libft/ft_strrchr.c) : Finds the last occurrence of a character in a string.
-- [**STRLCAT**](libft/ft_strlcat.c) : Concatenates two strings, ensuring the result fits within a given size.
-- [**STRLCPY**](libft/ft_strlcpy.c) : Copies a string to a destination with size limits.
-- [**STRNCMP**](libft/ft_strncmp.c) : Compares two strings up to a specified number of characters.
-- [**STRDUP**](libft/ft_strdup.c) : Duplicates a string.
-- [**STRNSTR**](libft/ft_strnstr.c) : Finds the first occurrence of a substring within a string.
-- [**STRJOIN**](libft/ft_strjoin.c) : Concatenates two strings into a new one.
-- [**STRTRIM**](libft/ft_strtrim.c) : Removes leading and trailing whitespace from a string.
-- [**SUBSTR**](libft/ft_substr.c) : Extracts a substring from a string.
-- [**SPLIT**](libft/ft_split.c) : Splits a string into an array of substrings based on a delimiter.
-- [**STRMAPI**](libft/ft_strmapi.c): Applies a function to each character of a string.
-- [**STRITERI**](libft/ft_striteri.c) : Iterates through a string and applies a function to each character.
+- [**ft_strlen**](libft/ft_strlen.c): longitud de una cadena.
+- [**ft_strchr**](libft/ft_strchr.c): primera aparición de un carácter.
+- [**ft_strrchr**](libft/ft_strrchr.c): última aparición de un carácter.
+- [**ft_strlcat**](libft/ft_strlcat.c): concatena dos cadenas respetando un tamaño máximo.
+- [**ft_strlcpy**](libft/ft_strlcpy.c): copia una cadena con límite de tamaño.
+- [**ft_strncmp**](libft/ft_strncmp.c): compara dos cadenas hasta n caracteres.
+- [**ft_strdup**](libft/ft_strdup.c): duplica una cadena.
+- [**ft_strnstr**](libft/ft_strnstr.c): busca una subcadena dentro de otra.
+- [**ft_strjoin**](libft/ft_strjoin.c): une dos cadenas en una nueva.
+- [**ft_strtrim**](libft/ft_strtrim.c): recorta caracteres del principio y del final.
+- [**ft_substr**](libft/ft_substr.c): extrae una subcadena.
+- [**ft_split**](libft/ft_split.c): divide una cadena en un array según un delimitador.
+- [**ft_strmapi**](libft/ft_strmapi.c): aplica una función a cada carácter devolviendo una cadena nueva.
+- [**ft_striteri**](libft/ft_striteri.c): aplica una función a cada carácter in situ.
 
-### ᴄʜᴀʀᴀᴄᴛᴇʀ ᴄʜᴇᴄᴋɪɴɢ ᴀɴᴅ ᴄᴏɴᴠᴇʀꜱɪᴏɴ
+### Comprobación y conversión de caracteres
 
-- [**ISALPHA**](libft/ft_isalpha.c) : Checks if a character is alphabetic.
-- [**ISDIGIT**](libft/ft_isdigit.c): Checks if a character is a digit.
-- [**ISALNUM**](libft/ft_isalnum.c) : Checks if a character is alphanumeric.
-- [**ISASCII**](libft/ft_isascii.c) : Checks if a character is in the ASCII table.
-- [**ISPRINT**](libft/ft_isprint.c) : Checks if a character is printable.
-- [**TOUPPER**](libft/ft_toupper.c): Converts a lowercase character to uppercase.
-- [**TOLOWER**](libft/ft_tolower.c) : Converts an uppercase character to lowercase.
+- [**ft_isalpha**](libft/ft_isalpha.c): ¿es alfabético?
+- [**ft_isdigit**](libft/ft_isdigit.c): ¿es un dígito?
+- [**ft_isalnum**](libft/ft_isalnum.c): ¿es alfanumérico?
+- [**ft_isascii**](libft/ft_isascii.c): ¿está en la tabla ASCII?
+- [**ft_isprint**](libft/ft_isprint.c): ¿es imprimible?
+- [**ft_toupper**](libft/ft_toupper.c): pasa a mayúscula.
+- [**ft_tolower**](libft/ft_tolower.c): pasa a minúscula.
 
-### ᴍᴇᴍᴏʀʏ ᴍᴀɴᴀɢᴇᴍᴇɴᴛ
+### Gestión de memoria
 
-- [**MEMSET**](libft/ft_memset.c) : Fills a block of memory with a specific value.
-- [**BZERO**](libft/ft_bzero.c) : Sets all bytes of a memory area to zero.
-- [**MEMCPY**](libft/ft_memcpy.c) : Copies a block of memory from one location to another.
-- [**MEMMOVE**](libft/ft_memmove.c): Similar to `ft_memcpy`, but handles overlapping memory areas.
-- [**MEMCHR**](libft/ft_memchr.c) : Searches for a specific byte in a block of memory.
-- [**MEMCMP**](libft/ft_memcmp.c): Compares two blocks of memory.
+- [**ft_memset**](libft/ft_memset.c): rellena un bloque de memoria con un valor.
+- [**ft_bzero**](libft/ft_bzero.c): pone a cero un bloque de memoria.
+- [**ft_memcpy**](libft/ft_memcpy.c): copia memoria de un sitio a otro.
+- [**ft_memmove**](libft/ft_memmove.c): como memcpy, pero gestiona solapamientos.
+- [**ft_memchr**](libft/ft_memchr.c): busca un byte en un bloque de memoria.
+- [**ft_memcmp**](libft/ft_memcmp.c): compara dos bloques de memoria.
+- [**ft_calloc**](libft/ft_calloc.c): reserva memoria e inicializa a cero.
 
-### ɪɴᴘᴜᴛ/ᴏᴜᴛᴘᴜᴛ
+### Entrada / salida sobre descriptores
 
-- [**PUTCHAR_FD**](libft/ft_putchar_fd.c): Writes a character to a file descriptor.
-- [**PUTSTR_FD**](libft/ft_putstr_fd.c) : Writes a string to a file descriptor.
-- [**PUTENDL_FD**](libft/ft_putendl_fd.c) : Writes a string followed by a newline to a file descriptor.
-- [**PUTNBR_FD**](libft/ft_putnbr_fd.c) : Writes an integer as a string to a file descriptor.
+- [**ft_putchar_fd**](libft/ft_putchar_fd.c): escribe un carácter en un fd.
+- [**ft_putstr_fd**](libft/ft_putstr_fd.c): escribe una cadena en un fd.
+- [**ft_putendl_fd**](libft/ft_putendl_fd.c): escribe una cadena y un salto de línea.
+- [**ft_putnbr_fd**](libft/ft_putnbr_fd.c): escribe un entero en un fd.
 
-### ᴄᴏɴᴠᴇʀꜱɪᴏɴ
+### Conversión
 
-- [**ATOI**](libft/ft_atoi.c): Converts a string to an integer.
-- [**ITOA**](libft/ft_itoa.c): Converts an integer to a string.
+- [**ft_atoi**](libft/ft_atoi.c): convierte una cadena en un entero.
+- [**ft_itoa**](libft/ft_itoa.c): convierte un entero en una cadena.
 
-### ᴏᴛʜᴇʀ ᴜᴛɪʟɪᴛʏ ꜰᴜɴᴄᴛɪᴏɴꜱ
+### Bonus: listas enlazadas
 
-- [**CALLOC**](libft/ft_calloc.c): Allocates memory for an array of elements and initializes all bytes to zero.
+- [**ft_lstnew**](libft/ft_lstnew_BONUS.c): crea un nuevo nodo.
+- [**ft_lstadd_front**](libft/ft_lstadd_front_BONUS.c): añade un nodo al principio.
+- [**ft_lstsize**](libft/ft_lstsize_BONUS.c): cuenta los nodos.
+- [**ft_lstlast**](libft/ft_lstlast_BONUS.c): devuelve el último nodo.
+- [**ft_lstadd_back**](libft/ft_lstadd_back_BONUS.c): añade un nodo al final.
+- [**ft_lstdelone**](libft/ft_lstdelone_BONUS.c): libera un nodo.
+- [**ft_lstclear**](libft/ft_lstclear_BONUS.c): libera la lista completa.
+- [**ft_lstiter**](libft/ft_lstiter_BONUS.c): aplica una función a cada nodo.
+- [**ft_lstmap**](libft/ft_lstmap_BONUS.c): crea una lista nueva aplicando una función.
 
-### 𝗛𝗲𝗮𝗱𝗲𝗿 𝗮𝗻𝗱 𝗠𝗮𝗸𝗲𝗳𝗶𝗹𝗲
+### Cabecera y Makefile
 
-- [**LIBFT.H**](libft/libft.h) : Header file containing function prototypes and necessary includes.
-- [**MAKEFILE**](libft/Makefile) : Script to automate the compilation of the library.
+- [**libft.h**](libft/libft.h): prototipos e includes.
+- [**Makefile**](libft/Makefile): automatiza la compilación de la biblioteca.
+
+## ᴄᴏᴍᴘɪʟᴀᴄɪᴏ́ɴ
+
+Los fuentes y el `Makefile` están en la carpeta `libft/`:
+
+```bash
+cd libft
+make         # genera libft.a con las funciones obligatorias
+make bonus   # añade a libft.a las funciones de lista enlazada
+make clean   # borra los .o
+make fclean  # borra los .o y libft.a
+make re      # fclean + all
+```
+
+## ᴜꜱᴏ
+
+Enlaza la biblioteca al compilar tu programa e incluye la cabecera:
+
+```c
+#include "libft.h"
+```
+
+```bash
+cc main.c -L. -lft -o programa   # con libft.a y libft.h accesibles
+```
+
+## ᴇꜱᴛʀᴜᴄᴛᴜʀᴀ
+
+```
+libft/
+├── libft/          # fuentes (.c), libft.h y Makefile
+├── ReadmeFirst/    # apuntes y diagramas por función (+ carpeta BONUS)
+├── diagramas/      # esquemas de las funciones de lista
+└── README.md
+```
+
+## ᴀᴜᴛᴏʀ
+
+Ariel Arcos — [@0xARCOS](https://github.com/0xARCOS)
